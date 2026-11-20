@@ -1,0 +1,13 @@
+{
+  "case_id": "fictional-plain-warehouse",
+  "fictional": true,
+  "currency": "RUB",
+  "unit": "thousand",
+  "annual_discount_rate": "0.10",
+  "expected_project_npv": "24.793388429752066",
+  "periods": [
+    {"elapsed_years": "0", "opening_cash": "0", "cash_operating_before_wc_tax": "0", "cash_tax": "0", "capex_ex_vat": "100", "delta_operating_nwc": "0", "delta_vat_cash_tied_up": "0", "financing_cash_flow": "120", "project_fcf": "-100", "closing_cash": "20"},
+    {"elapsed_years": "1", "opening_cash": "20", "cash_operating_before_wc_tax": "80", "cash_tax": "10", "capex_ex_vat": "0", "delta_operating_nwc": "10", "delta_vat_cash_tied_up": "0", "financing_cash_flow": "-15", "project_fcf": "60", "closing_cash": "65"},
+    {"elapsed_years": "2", "opening_cash": "65", "cash_operating_before_wc_tax": "87", "cash_tax": "12", "capex_ex_vat": "0", "delta_operating_nwc": "-10", "delta_vat_cash_tied_up": "0", "financing_cash_flow": "-25", "project_fcf": "85", "closing_cash": "125"}
+  ]
+}
