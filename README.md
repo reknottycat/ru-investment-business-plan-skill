@@ -22,3 +22,8 @@ The Python standard-library checker validates the supplied fictional RUB case ag
 Independent pilot validation also matched seven Russian DOCX figures to a recalculated XLSX with the same fictional inputs and rejected an intentionally stale Word value. Those binary pilot files are not included here. This is not an official application, a regulatory or tax determination, an Excel IRR test, or a finance model for a live project.
 
 The package contains only original instructions, source code, and wholly synthetic input. Third-party templates, original workbooks, macros, customer materials, and private financial inputs are not included.
+
+## 验证地图 / Verification map
+
+见 [docs/verification-map.md](docs/verification-map.md)（版本绑定的验证入口、正反例与未核边界）。
+See [docs/verification-map.md](docs/verification-map.md) for the version-bound verification map.
